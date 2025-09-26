@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" maximum-scale="1.0", user-scalable="no">
+    <title>Yamaha R25</title>
+        <script src="https://kit.fontawesome.com/3db804e5d8.js" crossorigin="anonymous"></script>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            list-style:none;
+        }
+
+        body{
+            font-size: 16px;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            
+        }
+        .wrapper{
+            width: 100%;
+        }
+   
+
+        .container1{
+            display: flex;
+            position:relative;
+            width: 100%;
+            height: 100vh;
+            background-image: url(images/overlay.png),url(images/yamahar25.jpg);
+            background-position: center;
+            background-size: cover;
+        }
+
+        .header{
+            display: flex;
+            position: absolute;
+            width: 100%;
+            align-self: flex-start;
+            align-items: center;
+            justify-content: center;
+        }
+        .logo h1{
+            position: absolute;
+            top:30px;
+            left: 20px;
+            text-transform: uppercase;
+            color: white;
+            font-size: 1.7em;
+            font-weight: 500;
+        }
+
+        .pages{
+            display: block;
+            position: absolute;
+            right: 20px;
+            font-size: 1.4em;
+            top: 30px;
+            right: 20px;
+            color: white;
+        }
+
+        .pages ul li{
+            float: left;
+            padding: 0px 30px;
+            letter-spacing: 0.1em;
+             transition:  ease-in-out 0.5s;
+        }
+
+        
+
+        .pages ul li:hover{
+            transition:  ease-in-out 0.5s;
+            color: aquamarine;
+        }
+        
+        .textcontainer{
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+
+          .textcontainer h2,p{
+            color:white;
+        }
+
+          .textcontainer h2{
+          padding: 2px 0px;
+          font-size: 3em;
+          font-weight: 900;
+        }
+
+         .textcontainer p{
+          padding: 3px 0px 40px 0px;
+          font-size: 1.5em;
+          font-weight: 200;
+          letter-spacing: 0.2em;
+        }
+
+        .textcontainer a{
+
+            background-color: rgb(127, 255, 165);
+            padding: 14px 30px;
+            border: 0px;
+            border-radius: 0.5em;
+            font-weight: 600;
+            text-decoration: none;
+            color: black;
+            font-size: larger;
+        }
+        
+        .container2{
+            display: flex;
+            background-color: #eaebeb;
+            width: 100%;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            
+           
+        }
+        .yazi2{
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+             padding: 120px 0px 20px 0px;
+        }
+
+        .yazi2 h2{
+           
+            color: rgb(46, 43, 43);
+            font-size: 2.5em;
+            font-weight: 600;
+        }
+        
+        .yazi2 p {
+
+            color: rgb(116, 114, 114);
+            font-size: 1em;
+            font-weight: 400;
+        }
+
+        
+        .boxarea{
+            display: flex;
+            width: 80%;
+            justify-content: center;
+            gap: 20px;
+            align-items: stretch;
+            padding: 50px 0 100px 0;
+            text-align: center;
+            flex-wrap: wrap;
+            
+        }
+        .boxarea i {
+
+            font-size: 4em;
+            padding: 10px 0;
+            color: rgb(65, 184, 101);
+
+        }
+
+        .kutu{
+            flex-wrap: wrap;
+            flex-basis: 280px;
+            background-color: white;
+            padding: 50px 15px;
+            border-radius: 3%;
+            box-sizing: border-box;
+ 
+        }
+        .kutu p {
+            padding: 20px 0;
+            color:black;
+        }
+        
+
+        .container3{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            background-color: rgb(255, 255, 255);
+            padding: 100px 0;
+            box-shadow: inset 0 1px 0 0 rgba(0, 0, 0, 0.1);
+        }
+
+
+        .yazi3{
+            padding: 0 0 70px 0;
+            width: 100%;
+           display: flex;
+           justify-content: center;
+            flex-direction: column;
+            text-align: center;
+            
+        }
+
+        .yazi3 h2{
+                color: rgb(95, 94, 94);
+                font-size: 2.5em;
+                font-weight: 600;
+        }
+
+        .yazi3 p{
+                color: rgb(61, 58, 58);
+                font-size: 1.1em;
+                font-weight: 600;
+                letter-spacing: 0.1em;
+                font-weight: 400;
+        }
+
+        .kisiler{
+            flex-wrap: wrap;
+        padding: 80px 0;
+        display: flex;
+        width: 95%;
+        justify-content: center;
+        gap: 80px;
+        text-align: left;
+        border-top: 1px solid rgba(128, 128, 128, 0.205);
+        border-bottom: 1px solid rgba(128, 128, 128, 0.205);
+        }
+
+        .kisi1{
+            flex-basis: 200px;
+            display: flex;
+            gap:10px;
+            align-items: center;
+        }
+        
+        .kisibilgi{
+            gap: 8px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .kisi1 i{
+            font-size: 72px;
+            color: rgb(179, 177, 177);
+        }
+
+        .kisibaslik span{
+            font-size: 1.1em;
+            color: rgb(90, 86, 86);
+            font-weight: bold;
+        }
+
+        .kisileryazi{
+            padding: 50px 0;
+            max-width: 50%;
+            text-align: justify;
+            letter-spacing: 0.1em;
+            color: rgb(66, 63, 63);
+
+        }
+
+        .buttonmain{
+
+            background-color: rgb(17, 143, 143);
+            color: white;
+            border-radius: 20px;
+            text-align: center;
+            padding: 10px 30px;
+            font-weight:400;
+        }
+
+       .formcontainer{
+
+        width: 100%;
+       }
+
+       .container5{
+        padding: 80px 0 0 0;
+        width: 100%;
+        background-color: rgb(53, 52, 52);
+        color: rgba(255, 255, 255, 0.877);
+        font-weight: 300;
+        line-height: 2.3em;
+        letter-spacing: 1px;
+       }
+
+
+            ol, ul {
+            padding-left: 0rem;
+        }
+       .diziler{
+        display:flex;
+        gap: 50px;
+        justify-content: center;
+        flex-wrap: wrap;
+       }
+
+      .dizi ul li:nth-child(1){
+
+        font-weight: bold;
+      }
+
+      .dizi{
+
+        flex-basis:200px;
+        
+      }
+
+
+      .sosyal{
+        text-align: center;
+        padding: 50px 0px 0px 0px;
+        text-transform: uppercase;
+      }
+
+
+
+
+
+
+
+      
+/* 
+    @media screen and (max-width:780px){
+
+        .yazi2
+
+        .pages ul li{
+
+            font-size: 0.8  em;
+            padding: 0px 10px;
+
+            
+
+        }
+
+        .container1{
+        
+            height: 65vh;
+        }
+        .textcontainer h2 {
+            padding: 2px 0px;
+            font-size: 2em;
+            font-weight: 900;
+        }
+            
+                    .textcontainer p {
+            padding: 3px 0px 40px 0px;
+            font-size: 1em;
+            font-weight: 200;
+            letter-spacing: 0.2em;
+        }
+
+
+                .textcontainer a {
+                    
+                    padding: 8px 20px;
+                    font-size: 1em;
+                }
+
+                .text{
+
+                    padding-top: 30px;
+                }
+
+
+                .kutu {
+                    flex-basis: 100%;
+                    flex-direction: column;
+                   
+                }
+
+                 .dizi{
+
+        flex-basis:25%;
+        
+      }
+    } */
+
+
+ 
+
+
+
+
+
+      @media screen and (max-width:640px){
+
+        .logo{
+
+             font-size: 0.6em;
+        }
+
+        
+        .pages ul li{
+
+            font-size: 0.6em;
+            padding: 0px 10px;
+
+            
+
+        }
+
+        .container1{
+        
+            height: 50vh;
+        }
+        .textcontainer h2 {
+           
+            font-size: 1.4em;
+            font-weight: 600;
+        }
+            
+                    .textcontainer p {
+            padding: 3px 0px 40px 0px;
+            font-size: 0.6em;
+            font-weight: 200;
+            
+        }
+
+
+                .textcontainer a {
+                    
+                    padding: 8px 20px;
+                    font-size: 1em;
+                }
+
+                .text{
+
+                    padding-top: 30px;
+                }
+
+
+                .kutu {
+                    flex-basis: 100%;
+                    flex-direction: column;
+                   
+                }
+
+                 .dizi{
+
+                    flex-basis:50%;
+                    
+                }
+    }
+
+
+
+
+    
+
+
+
+
+
+       @media screen and (max-width:780px){
+
+
+        .pages ul li{
+
+            font-size: 0.8  em;
+            padding: 0px 10px;
+
+        }
+
+        .logo h1{
+
+             font-size: 1.4em;
+
+        }
+
+        .container1{
+        
+            height: 65vh;
+        }
+        .textcontainer h2 {
+            padding: 2px 0px;
+            font-size: 2em;
+            font-weight: 900;
+        }
+            
+                    .textcontainer p {
+            padding: 3px 0px 40px 0px;
+            font-size: 1em;
+            font-weight: 200;
+            letter-spacing: 0.2em;
+        }
+
+
+                .textcontainer a {
+                    
+                    padding: 8px 20px;
+                    font-size: 1em;
+                }
+
+                .text{
+
+                    padding-top: 30px;
+                }
+
+
+                .kutu {
+                    flex-basis: 100%;
+                    flex-direction: column;
+                   
+                }
+
+                 .dizi{
+
+        flex-basis:25%;
+        
+      }
+    }
+
+
+ 
+
+
+
+
+
+      @media screen and (max-width:460px){
+
+        .logo{
+
+             font-size: 0.4em;
+        }
+
+        .yazi2{
+
+            max-width: 70%;
+        }
+
+
+        .yazi3{
+
+            max-width: 70%;
+
+        }
+        .yazi2 h2 {
+            color: rgb(46, 43, 43);
+            font-size: 2em;
+            font-weight: 600;
+}
+
+
+
+        
+        .pages ul li{
+
+            font-size: 0.5em;
+            padding: 0px 5px;
+
+            
+
+        }
+
+        .container1{
+        
+            height: 40vh;
+        }
+        .textcontainer h2 {
+           
+            font-size: 1.4em;
+            font-weight: 600;
+        }
+            
+                    .textcontainer p {
+            padding: 0px 0px 0px 0px;
+            font-size: 0.6em;
+            font-weight: 200;
+            
+        }
+
+
+                .textcontainer a {
+                    
+                    padding: 4px 10px;
+                    font-size: 0.8em;
+                }
+
+                .text{
+
+                    padding-top: 30px;
+                }
+
+
+                .kutu {
+                    flex-basis: 100%;
+                    flex-direction: column;
+                   
+                }
+
+                 .dizi{
+
+                    flex-basis:100%;
+                    text-align: center;
+                    justify-content: center;
+                    
+                }
+
+
+                .container3{
+
+                    display: none;
+                }
+
+                .formcontainer{
+
+                    display: none;
+                }
+    }
+
+
+
+
+
+
+
+    </style>
+</head>
+<body>
+
+        <div class="wrapper">
+
+            <div class="container1">
+                <nav>
+                        <div class="header">
+                           <div class="logo"> <h1>TEMPLATED BY EGE</h1></div>
+                           <div class="pages"> 
+                            <ul>
+                            <li>Home</li>
+                            <li>Generic</li>
+                            <li>Products</li>
+                            </ul></div>
+                            </div>
+                 </nav>
+                 
+                            <div class="textcontainer"> 
+                                <div class="text">
+                                    <h2>Hi My Name is Motorcyle</h2>
+                                    <p>Lorem ipsum dolor sit , adipisicing elit.</p>
+                                    <a href="#">Lorem İpsum Dolor</a> 
+                                </div>
+                            </div>   
+            </div>
+
+
+
+
+            <section class="container2">
+
+                        <div class="yazi2">
+                        <h2>Yamaha Yzf R25 2025 Modal</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos culpa temp.</p> 
+                         </div>
+
+                        <div class="boxarea">
+                                        <div class="kutu">
+                                            <i class="fa-solid fa-motorcycle"></i>
+                                            <h4>Lorem İpsum Dolor</h4>
+                                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos culpa temp.</p>
+                                        </div>
+                                        <div class="kutu">
+                                            <i class="fa-solid fa-road"></i>
+                                            <h4>Lorem İpsum Dolor</h4>
+                                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos culpa temp.</p>
+                                        </div>
+                                        <div class="kutu">
+                                            <i class="fa-solid fa-caravan"></i>
+                                            <h4>Lorem İpsum Dolor</h4>
+                                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi eaque officia, dignissimos architecto repellat, distinctio dolore, odit maxime ipsum rerum iure aperiam debitis velit deserunt voluptatum voluptas molestias culpa labore.Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos culpa temp.</p>
+                                        </div>
+                        </div>
+            </section>
+
+
+
+            <!-- 3.Bölüm -->
+
+
+
+            <div class="container3">
+
+                        <div class="yazi3">
+                            <h2>Lorem İpsum Dolor Sit</h2>
+                            <p>Lorem ipsum dolor sit amet. consectetur adipisicing elit. Distinctio autem</p>
+                        </div>
+
+
+
+
+                        <div class="kisiler">
+
+                            <div class="kisi1">
+                                <div class="kisifoto"><i class="fa-solid fa-user"></i></div>
+                                        <div class="kisibilgi">
+                                            <div class="kisibaslik"> <span>Lorem İpsum</span></div>
+                                            <div class="kisiaciklama"><span>Lorem İpsum </span></div>
+                                        </div>
+                            </div>
+                          
+                            
+
+                            <div class="kisi1">
+                                <div class="kisifoto"><i class="fa-solid fa-user"></i></div>
+                                        <div class="kisibilgi">
+                                            <div class="kisibaslik"> <span>Lorem İpsum</span></div>
+                                            <div class="kisiaciklama"><span>Lorem İpsum</span></div>
+                                        </div>
+                            </div>
+                        
+
+                         
+                           <div class="kisi1">
+                                <div class="kisifoto"><i class="fa-solid fa-user"></i></div>
+                                        <div class="kisibilgi">
+                                            <div class="kisibaslik"> <span>Lorem İpsum</span></div>
+                                            <div class="kisiaciklama"><span>Lorem İpsum </span></div>
+                                        </div>
+                            </div>
+                         
+
+
+                           <div class="kisi1">
+                                <div class="kisifoto"><i class="fa-solid fa-user"></i></div>
+                                        <div class="kisibilgi">
+                                            <div class="kisibaslik"> <span>Lorem İpsum</span></div>
+                                            <div class="kisiaciklama"><span>Lorem İpsum</span></div>
+                                        </div>
+                            </div>
+                       
+
+
+                         </div>
+
+
+
+                            <div class="kisileryazi">
+                                <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus blanditiis laboriosam fuga, vel rerum esse quod adipisci 
+                                possimus accusantium mollitia dicta qui dolore numquam architecto repellat. Dicta reiciendis officia deleniti.</span></div>
+                            <div class="buttonmain">Lorem İpsum Dolor sit</div>
+
+            </div>
+
+            <div class="formcontainer bg-info">
+             <section class="container col-5 pb-5">
+
+                <div class="yazi8 text-center pt-5">
+                    <h2>Yamaha Yzf R25 2025 Modal</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos culpa temp.</p> 
+                 </div>
+
+
+               <div class="container4">
+                            <div class="input-group mb-3">
+                        <span class="input-group-text" id="basic-addon1">@</span>
+                        <input type="text" class="form-control" placeholder="Username" aria-label="Username" aria-describedby="basic-addon1">
+                        </div>
+
+                        <div class="input-group mb-3">
+                        <input type="text" class="form-control" placeholder="Recipient’s username" aria-label="Recipient’s username" aria-describedby="basic-addon2">
+                        <span class="input-group-text" id="basic-addon2">@example.com</span>
+                        </div>
+
+                        <div class="mb-3">
+                        <label for="basic-url" class="form-label">Your vanity URL</label>
+                        <div class="input-group">
+                            <span class="input-group-text" id="basic-addon3">https://example.com/users/</span>
+                            <input type="text" class="form-control" id="basic-url" aria-describedby="basic-addon3 basic-addon4">
+                        </div>
+                        <div class="form-text" id="basic-addon4">Example help text goes outside the input group.</div>
+                        </div>
+
+                        <div class="input-group mb-3">
+                        <span class="input-group-text">$</span>
+                        <input type="text" class="form-control" aria-label="Amount (to the nearest dollar)">
+                        <span class="input-group-text">.00</span>
+                        </div>
+
+                        <div class="input-group mb-3">
+                        <input type="text" class="form-control" placeholder="Username" aria-label="Username">
+                        <span class="input-group-text">@</span>
+                        <input type="text" class="form-control" placeholder="Server" aria-label="Server">
+                        </div>
+
+                        <div class="input-group">
+                        <span class="input-group-text">With textarea</span>
+                        <textarea class="form-control" aria-label="With textarea"></textarea>
+                        </div>
+                        
+            
+            </section>
+            </div>
+
+        </div>
+
+
+
+
+        <div class="container5">
+
+            <div class="diziler">
+           <div class="dizi">
+            <ul>
+                <li>Lorem İpsum Dolor</li>
+                 <li>Lorem İpsum Dolor</li>
+                  <li>Lorem İpsum Dolor</li>
+                   <li>Lorem İpsum Dolor</li>
+                    <li>Lorem İpsum Dolor</li>
+                
+            </ul>
+           </div>
+           <div class="dizi">
+            <ul>
+                <li>Lorem İpsum Dolor</li>
+                 <li>Lorem İpsum Dolor</li>
+                  <li>Lorem İpsum Dolor</li>
+                   <li>Lorem İpsum Dolor</li>
+                    <li>Lorem İpsum Dolor</li>
+                
+            </ul>
+           </div>
+           <div class="dizi">
+            <ul>
+                <li>Lorem İpsum Dolor</li>
+                 <li>Lorem İpsum Dolor</li>
+                  <li>Lorem İpsum Dolor</li>
+                   <li>Lorem İpsum Dolor</li>
+                    <li>Lorem İpsum Dolor</li>
+                
+            </ul>
+           </div>
+           <div class="dizi">
+            <ul>
+                <li>Lorem İpsum Dolor</li>
+                 <li>Lorem İpsum Dolor</li>
+                  <li>Lorem İpsum Dolor</li>
+                   <li>Lorem İpsum Dolor</li>
+                    <li>Lorem İpsum Dolor</li>
+                
+            </ul>
+           </div>
+           <div class="dizi">
+            <ul>
+                 <li>Lorem İpsum Dolor</li>
+                 <li>Lorem İpsum Dolor</li>
+                  <li>Lorem İpsum Dolor</li>
+                   <li>Lorem İpsum Dolor</li>
+                    <li>Lorem İpsum Dolor</li>
+                
+            </ul>
+           </div>
+         </div>  
+
+           <div class="sosyal">
+            <p>untitled all rights reserved desing By Ege</p>
+
+           </div>
+        </div>
+
+
+
+
+
+
+
+
+        </div>
+    
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
